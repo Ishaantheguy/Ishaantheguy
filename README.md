@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=20&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=System+Programming;Security+Research;Reverse+Engineering;Binary+Exploitation" />
 </p>
 
-I'm a third-year Computer Engineering student at DJSCE, Mumbai (CGPA: 9.46).
+I'm a fourth-year Computer Engineering student at DJSCE, Mumbai (CGPA: 9.4).
 My main interests are system programming, security research, and reverse engineering.
 
 * 🌐 [Blog](https://ishaantheguy.in/blog)
