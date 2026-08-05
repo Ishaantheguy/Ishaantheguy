@@ -34,11 +34,13 @@ My main interests are system programming, security research, and reverse enginee
 ---
 
 ## 🧠 Experience
+**Cybersecurity Intern – IIT Bombay (2026)**
+Working on multiple projects involving apk security analysis, building firmware and reverse engineering software.
 
 **Research Intern – VJTI Mumbai (2025)**
 Worked on reverse engineering and low-level systems. Used tools like Ghidra and IDA to analyze binaries and understand execution flow.
 
-**Risk Analyst Intern – Deloitte (2025)**
+**Risk Analyst Intern – Deloitte (2024)**
 Performed vulnerability assessments and documented security issues with recommended fixes.
 
 **Research Head – ACM Committee (2025–2026)**
