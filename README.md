@@ -1,11 +1,11 @@
 # Hi, I'm Ishaan Sheth
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=20&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=System+Programming;Security+Research;Reverse+Engineering;Binary+Exploitation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=20&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=System+Programming;Security+Research;Reverse+Engineering;Binary+Exploitation;Embedded+Programming" />
 </p>
 
 I'm a fourth-year Computer Engineering student at DJSCE, Mumbai (CGPA: 9.4).
-My main interests are system programming, security research, and reverse engineering.
+My main interests are system programming, security research, reverse engineering and a bit of embedded programming.
 
 * 🌐 [Blog](https://ishaantheguy.in/blog)
 * 📧 [ishaanksheth2@gmail.com](mailto:ishaanksheth2@gmail.com)
@@ -27,6 +27,7 @@ My main interests are system programming, security research, and reverse enginee
 
 * System Programming (C, x86-64 Assembly, Windows internals)
 * Reverse Engineering (Ghidra, IDA, WinDbg)
+* Embedded Programming (C, AVR, Xtensa, Assembly)
 * Web Security (XSS, SQLi, CORS)
 * Network Security (TCP/IP, packet analysis)
 * Basic Quantum Computing (Qiskit)
@@ -53,11 +54,17 @@ Guided students in research and helped with paper writing and project direction.
 **Meltdown Attack Implementation (2026)**
 Cache side-channel attack demonstrating kernel memory leakage using CPU behavior.
 
+**Bare Metal Programming (2026)**
+Using C and micro-controller specific assembly to control hardware-level register values to perform some shiz.
+
+**Prefetch Attack Implementation (2026)**
+A microarchitectural side-channel attack using the prefetch instruction to leak data from memory.
+
+**Multi-Layer LLM Inference Optimization(2026)**
+An experimental project implementing a adaptive controller using different caching strategies to reduce latency in LLM inference.
+
 **Yan85 Emulator Reverse Engineering (2025)**
 Reverse engineered a custom VM and built an exploit using its syscall logic.
-
-**HTTP Server in x86 Assembly (2025)**
-Built a minimal HTTP server entirely in assembly using sockets.
 
 ---
 
@@ -75,6 +82,7 @@ Built a minimal HTTP server entirely in assembly using sockets.
 * Kernel-level exploitation
 * Post-quantum cryptography
 * Hardware security
+* Microcontrollers
 
 ---
 
